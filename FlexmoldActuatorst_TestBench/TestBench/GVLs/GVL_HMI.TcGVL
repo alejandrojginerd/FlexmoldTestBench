@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.12">
+  <GVL Name="GVL_HMI" Id="{fdd81f6d-16d6-4dfb-805a-c7dca46c9f24}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL
+	fDisplacement		: REAL;
+	fTime				: REAL;
+	fBlendTime			: REAL;
+	
+	eRunSelect			: int;
+	bRunCMD				: BOOL;
+	bAbortCMD			: BOOL;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

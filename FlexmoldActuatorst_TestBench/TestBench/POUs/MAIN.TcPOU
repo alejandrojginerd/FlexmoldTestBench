@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.12">
+  <POU Name="MAIN" Id="{f732660a-1018-4f89-957d-b11aa003268d}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	fbMotor		: FB_MOTOR_SC;
+	
+	
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[fbMotor();
+
+IF (GVL_HMI.bAbortCMD) THEN
+	fbMotor.AcknoledgeErr();
+END_IF
+
+IF (GVL_HMI.bRunCMD) THEN
+	GVL_HMI.bRunCMD := false;
+	CASE GVL_HMI.eRunSelect OF
+	0:
+		fbMotor.LSPB(
+			fdisp 			:= GVL_HMi.fDisplacement,
+			fTime			:= GVL_HMI.fTime,
+			fBlendTime		:= GVL_hmi.fBlendTime);	
+	1:
+		fbMotor.Calib01();	
+	2:
+		fbMotor.Calib02(disp := GVL_hmi.fDisplacement);
+	
+END_CASE
+END_IF
+]]></ST>
+    </Implementation>
+    <LineIds Name="MAIN">
+      <LineId Id="2" Count="0" />
+      <LineId Id="38" Count="0" />
+      <LineId Id="37" Count="0" />
+      <LineId Id="39" Count="1" />
+      <LineId Id="17" Count="0" />
+      <LineId Id="10" Count="0" />
+      <LineId Id="41" Count="0" />
+      <LineId Id="21" Count="1" />
+      <LineId Id="28" Count="3" />
+      <LineId Id="25" Count="0" />
+      <LineId Id="33" Count="0" />
+      <LineId Id="26" Count="0" />
+      <LineId Id="36" Count="0" />
+      <LineId Id="27" Count="0" />
+      <LineId Id="19" Count="1" />
+      <LineId Id="12" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

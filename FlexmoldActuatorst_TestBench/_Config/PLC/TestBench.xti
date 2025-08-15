@@ -1,0 +1,294 @@
+<?xml version="1.0"?>
+<TcSmItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4024.53" ClassName="CNestedPlcProjDef">
+	<DataTypes>
+		<DataType>
+			<Name GUID="{E75CC49D-A636-F3F0-1980-5F1132949F02}" Namespace="MotorLib" AutoDeleteType="true">MOTOR_DIAGNOSTIC</Name>
+			<BitSize>32</BitSize>
+			<BaseType GUID="{18071995-0000-0000-0000-000000000008}">UDINT</BaseType>
+			<EnumInfo>
+				<Text><![CDATA[NO_ERROR]]></Text>
+				<Enum>0</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[TEMP_LIMIT_EXCEDED]]></Text>
+				<Enum>1</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[MOTOR_STALLED]]></Text>
+				<Enum>2</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[INVALID_RAMP_SEQUENCE]]></Text>
+				<Enum>3</Enum>
+			</EnumInfo>
+			<Default>
+				<EnumText>NO_ERROR</EnumText>
+			</Default>
+			<Properties>
+				<Property>
+					<Name>qualified_only</Name>
+				</Property>
+				<Property>
+					<Name>strict</Name>
+				</Property>
+				<Property>
+					<Name>to_string</Name>
+				</Property>
+				<Property>
+					<Name>to_string_function</Name>
+					<Value>__TO_STRING__1139</Value>
+				</Property>
+				<Property>
+					<Name>to_wstring_function</Name>
+					<Value>__TO_WSTRING__1139</Value>
+				</Property>
+			</Properties>
+		</DataType>
+		<DataType>
+			<Name GUID="{805E32DE-1282-1ECE-043C-AB5C9B43F3F2}" Namespace="MotorLib" AutoDeleteType="true">DEVICE_STATUS</Name>
+			<BitSize>32</BitSize>
+			<BaseType GUID="{18071995-0000-0000-0000-000000000008}">UDINT</BaseType>
+			<EnumInfo>
+				<Text><![CDATA[NONE]]></Text>
+				<Enum>0</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIBRATION_SEQUENCE_01_STARTED]]></Text>
+				<Enum>1</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIBRATION_SEQUENCE_01_FAILED]]></Text>
+				<Enum>2</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIBRATION_SEQUENCE_01_SUCCESS]]></Text>
+				<Enum>3</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIBRATION_SEQUENCE_02_STARTED]]></Text>
+				<Enum>4</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIBRATION_SEQUENCE_02_FAILED]]></Text>
+				<Enum>5</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIBRATION_SEQUENCE_02_SUCCESS]]></Text>
+				<Enum>6</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[RAMP_SEQUENCE_COMPLETED]]></Text>
+				<Enum>7</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[RAMP_SEQUENCE_RUNNING]]></Text>
+				<Enum>8</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[RAMP_SEQUENCE_FAILED]]></Text>
+				<Enum>9</Enum>
+			</EnumInfo>
+			<Default>
+				<EnumText>NONE</EnumText>
+			</Default>
+			<Properties>
+				<Property>
+					<Name>qualified_only</Name>
+				</Property>
+				<Property>
+					<Name>strict</Name>
+				</Property>
+				<Property>
+					<Name>to_string</Name>
+				</Property>
+				<Property>
+					<Name>to_string_function</Name>
+					<Value>__TO_STRING__1142</Value>
+				</Property>
+				<Property>
+					<Name>to_wstring_function</Name>
+					<Value>__TO_WSTRING__1142</Value>
+				</Property>
+			</Properties>
+		</DataType>
+		<DataType>
+			<Name GUID="{DF64A07D-2916-A1E5-FF8F-2CD16F727A0A}" Namespace="MotorLib" AutoDeleteType="true">MOTOR_MODE</Name>
+			<BitSize>32</BitSize>
+			<BaseType GUID="{18071995-0000-0000-0000-000000000008}">UDINT</BaseType>
+			<EnumInfo>
+				<Text><![CDATA[DISPLACEMENT]]></Text>
+				<Enum>0</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[MOVE_TIME]]></Text>
+				<Enum>1</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIB_SEQ_01]]></Text>
+				<Enum>2</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[CALIB_SEQ_02]]></Text>
+				<Enum>3</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[ABORT_OPERATION]]></Text>
+				<Enum>4</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[RAMP]]></Text>
+				<Enum>5</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[None]]></Text>
+				<Enum>255</Enum>
+			</EnumInfo>
+			<Default>
+				<EnumText>DISPLACEMENT</EnumText>
+			</Default>
+			<Properties>
+				<Property>
+					<Name>qualified_only</Name>
+				</Property>
+				<Property>
+					<Name>strict</Name>
+				</Property>
+				<Property>
+					<Name>to_string</Name>
+				</Property>
+				<Property>
+					<Name>to_string_function</Name>
+					<Value>__TO_STRING__1145</Value>
+				</Property>
+				<Property>
+					<Name>to_wstring_function</Name>
+					<Value>__TO_WSTRING__1145</Value>
+				</Property>
+			</Properties>
+		</DataType>
+		<DataType>
+			<Name GUID="{FB1136C6-6063-6F15-F59C-87E75A4C3B64}" Namespace="MotorLib" AutoDeleteType="true">MOTOR_DIRECTION</Name>
+			<BitSize>8</BitSize>
+			<BaseType GUID="{18071995-0000-0000-0000-000000000002}">USINT</BaseType>
+			<EnumInfo>
+				<Text><![CDATA[CLOCKWISE]]></Text>
+				<Enum>0</Enum>
+			</EnumInfo>
+			<EnumInfo>
+				<Text><![CDATA[ANTICLOCKWISE]]></Text>
+				<Enum>1</Enum>
+			</EnumInfo>
+			<Default>
+				<EnumText>CLOCKWISE</EnumText>
+			</Default>
+			<Properties>
+				<Property>
+					<Name>qualified_only</Name>
+				</Property>
+				<Property>
+					<Name>strict</Name>
+				</Property>
+				<Property>
+					<Name>to_string</Name>
+				</Property>
+				<Property>
+					<Name>to_string_function</Name>
+					<Value>__TO_STRING__1148</Value>
+				</Property>
+				<Property>
+					<Name>to_wstring_function</Name>
+					<Value>__TO_WSTRING__1148</Value>
+				</Property>
+			</Properties>
+		</DataType>
+	</DataTypes>
+	<Project GUID="{CF4EB08E-48A6-4173-B71B-EE1A97909B55}" Name="TestBench" PrjFilePath="..\..\TestBench\TestBench.plcproj" TmcFilePath="..\..\TestBench\TestBench.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
+		<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcPath="TestBench\TestBench.tmc" TmcHash="{25596C88-9C10-11C0-A0C7-4DA0F87C4A65}">
+			<Name>TestBench Instance</Name>
+			<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
+			<Vars VarGrpType="1">
+				<Name>PlcTask Inputs</Name>
+				<Var>
+					<Name>MAIN.fbMotor.position</Name>
+					<Type>REAL</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.temperature</Name>
+					<Type>REAL</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.motorDiag</Name>
+					<Type GUID="{E75CC49D-A636-F3F0-1980-5F1132949F02}" Namespace="MotorLib">MOTOR_DIAGNOSTIC</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.deviceStatus</Name>
+					<Type GUID="{805E32DE-1282-1ECE-043C-AB5C9B43F3F2}" Namespace="MotorLib">DEVICE_STATUS</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.firmwareVersion</Name>
+					<Type>UDINT</Type>
+				</Var>
+			</Vars>
+			<Vars VarGrpType="2" AreaNo="1">
+				<Name>PlcTask Outputs</Name>
+				<Var>
+					<Name>MAIN.fbMotor.rpm</Name>
+					<Comment><![CDATA[ movement max speed]]></Comment>
+					<Type>REAL</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.displacement</Name>
+					<Comment><![CDATA[ target displacement]]></Comment>
+					<Type>REAL</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.moveTime</Name>
+					<Comment><![CDATA[ movement time]]></Comment>
+					<Type>REAL</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.rampDelay</Name>
+					<Comment><![CDATA[ LSPB blend time]]></Comment>
+					<Type>REAL</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.mode</Name>
+					<Type GUID="{DF64A07D-2916-A1E5-FF8F-2CD16F727A0A}" Namespace="MotorLib">MOTOR_MODE</Type>
+				</Var>
+				<Var>
+					<Name>MAIN.fbMotor.DIRECTION</Name>
+					<Type GUID="{FB1136C6-6063-6F15-F59C-87E75A4C3B64}" Namespace="MotorLib">MOTOR_DIRECTION</Type>
+				</Var>
+			</Vars>
+			<Contexts>
+				<Context>
+					<Id>0</Id>
+					<Name>PlcTask</Name>
+					<ManualConfig>
+						<OTCID>#x02010030</OTCID>
+					</ManualConfig>
+					<Priority>20</Priority>
+					<CycleTime>10000000</CycleTime>
+				</Context>
+			</Contexts>
+			<TaskPouOids>
+				<TaskPouOid Prio="20" OTCID="#x08502001"/>
+			</TaskPouOids>
+		</Instance>
+	</Project>
+	<Mappings>
+		<OwnerA Name="TestBench Instance">
+			<OwnerB Name="TIID^Device 1 (EtherCAT)^Box 1 (LAN9255_EtherCAT_Slave)">
+				<Link VarA="PlcTask Inputs^MAIN.fbMotor.deviceStatus" VarB="Inputs process data mapping^DeviceStatus"/>
+				<Link VarA="PlcTask Inputs^MAIN.fbMotor.motorDiag" VarB="Inputs process data mapping^MotorDiagnostic"/>
+				<Link VarA="PlcTask Inputs^MAIN.fbMotor.position" VarB="Inputs process data mapping^Position"/>
+				<Link VarA="PlcTask Outputs^MAIN.fbMotor.DIRECTION" VarB="Outputs process data mapping^Direction" Size="1"/>
+				<Link VarA="PlcTask Outputs^MAIN.fbMotor.displacement" VarB="Outputs process data mapping^Displacement"/>
+				<Link VarA="PlcTask Outputs^MAIN.fbMotor.mode" VarB="Outputs process data mapping^Mode"/>
+				<Link VarA="PlcTask Outputs^MAIN.fbMotor.moveTime" VarB="Outputs process data mapping^Time"/>
+				<Link VarA="PlcTask Outputs^MAIN.fbMotor.rampDelay" VarB="Outputs process data mapping^RampDelay"/>
+				<Link VarA="PlcTask Outputs^MAIN.fbMotor.rpm" VarB="Outputs process data mapping^RPM"/>
+			</OwnerB>
+		</OwnerA>
+	</Mappings>
+</TcSmItem>
